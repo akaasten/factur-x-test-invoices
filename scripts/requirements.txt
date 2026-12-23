@@ -1,0 +1,5 @@
+lxml==6.2.1
+pikepdf==10.18.5
+pillow==13.0.0
+reportlab==5.2.0
+saxonche==13.1.1

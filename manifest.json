@@ -1,0 +1,898 @@
+{
+  "name": "Factur-X test invoices",
+  "facturXVersion": "1.10 (ZUGFeRD 2.6)",
+  "generated": "2026-12-23",
+  "licence": {
+    "invoices": "CC0-1.0",
+    "scripts": "MIT"
+  },
+  "files": [
+    {
+      "id": "V1",
+      "pdf": "valid/V1-en16931-une-ligne-20.pdf",
+      "xml": "valid/V1-en16931-une-ligne-20.xml",
+      "profile": "EN 16931",
+      "title": "EN 16931, one line at 20 %",
+      "targetRule": null,
+      "severity": null,
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "yes (profile and BR-FR rules; no platform tested)",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": []
+    },
+    {
+      "id": "V2",
+      "pdf": "valid/V2-en16931-deux-taux.pdf",
+      "xml": "valid/V2-en16931-deux-taux.xml",
+      "profile": "EN 16931",
+      "title": "EN 16931, two VAT rates (20 % and 5.5 %)",
+      "targetRule": null,
+      "severity": null,
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "yes (profile and BR-FR rules; no platform tested)",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": []
+    },
+    {
+      "id": "V3",
+      "pdf": "valid/V3-franchise-tva.pdf",
+      "xml": "valid/V3-franchise-tva.xml",
+      "profile": "EN 16931",
+      "title": "VAT exemption (category E) with reason art. 293 B CGI",
+      "targetRule": null,
+      "severity": null,
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "yes (profile and BR-FR rules; no platform tested)",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": []
+    },
+    {
+      "id": "V4",
+      "pdf": "valid/V4-avoir-381.pdf",
+      "xml": "valid/V4-avoir-381.xml",
+      "profile": "EN 16931",
+      "title": "Credit note (type 381)",
+      "targetRule": null,
+      "severity": null,
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "yes (profile and BR-FR rules; no platform tested)",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": []
+    },
+    {
+      "id": "V5",
+      "pdf": "valid/V5-acompte.pdf",
+      "xml": "valid/V5-acompte.xml",
+      "profile": "EN 16931",
+      "title": "Prepaid amount (BT-113)",
+      "targetRule": null,
+      "severity": null,
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "yes (profile and BR-FR rules; no platform tested)",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": []
+    },
+    {
+      "id": "V6",
+      "pdf": "valid/V6-remise-globale.pdf",
+      "xml": "valid/V6-remise-globale.xml",
+      "profile": "EN 16931",
+      "title": "Document level allowance (BT-107)",
+      "targetRule": null,
+      "severity": null,
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "yes (profile and BR-FR rules; no platform tested)",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": []
+    },
+    {
+      "id": "V7",
+      "pdf": "valid/V7-basic-wl.pdf",
+      "xml": "valid/V7-basic-wl.xml",
+      "profile": "BASIC WL",
+      "title": "BASIC WL profile",
+      "targetRule": null,
+      "severity": null,
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "tolerated until 2027-09-01 (BASIC WL)",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [],
+        "afRelationship": "Data",
+        "brFr": []
+      },
+      "triggeredRules": []
+    },
+    {
+      "id": "V8",
+      "pdf": "valid/V8-minimum.pdf",
+      "xml": "valid/V8-minimum.xml",
+      "profile": "MINIMUM",
+      "title": "MINIMUM profile",
+      "targetRule": null,
+      "severity": null,
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "no (MINIMUM profile)",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [],
+        "afRelationship": "Data",
+        "brFr": [
+          "fatal:BR-FR-05_BT-22_AAB",
+          "fatal:BR-FR-05_BT-22_PMD",
+          "fatal:BR-FR-05_BT-22_PMT",
+          "fatal:BR-FR-12_BT-49",
+          "fatal:BR-FR-13_BT-34"
+        ]
+      },
+      "triggeredRules": []
+    },
+    {
+      "id": "X1",
+      "pdf": "invalid-xml/X1-numero-vide.pdf",
+      "xml": "invalid-xml/X1-numero-vide.xml",
+      "profile": "EN 16931",
+      "title": "Empty invoice number",
+      "targetRule": "BR-02",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-02",
+            "warning:[PEPPOL-EN16931-R008]-Document MUST not contain empty elements. (still status warning) ([ID PEPPOL-EN16931-R008] from /xslt/ZF_260/FACTUR-X_"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-02",
+          "warning:PEPPOL-EN16931-R008"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": [
+          "fatal:BR-FR-02_BT-1"
+        ]
+      },
+      "triggeredRules": [
+        "BR-02",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "id": "X2",
+      "pdf": "invalid-xml/X2-vendeur-sans-nom.pdf",
+      "xml": "invalid-xml/X2-vendeur-sans-nom.xml",
+      "profile": "EN 16931",
+      "title": "Empty seller name",
+      "targetRule": "BR-06",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-06",
+            "warning:[PEPPOL-EN16931-R008]-Document MUST not contain empty elements. (still status warning) ([ID PEPPOL-EN16931-R008] from /xslt/ZF_260/FACTUR-X_"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-06",
+          "warning:PEPPOL-EN16931-R008"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-06",
+        "PEPPOL-EN16931-R008"
+      ]
+    },
+    {
+      "id": "X3",
+      "pdf": "invalid-xml/X3-somme-des-lignes.pdf",
+      "xml": "invalid-xml/X3-somme-des-lignes.xml",
+      "profile": "EN 16931",
+      "title": "Sum of line amounts is 10.00 too high",
+      "targetRule": "BR-CO-10",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-CO-10",
+            "warning:Arithmetical issue:Payable total in XML is 370.00, but calculated total is 360.00 with tax basis 300.00 and with positions 300.00 = 300.00"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-CO-10"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-CO-10"
+      ]
+    },
+    {
+      "id": "X4",
+      "pdf": "invalid-xml/X4-total-ht.pdf",
+      "xml": "invalid-xml/X4-total-ht.xml",
+      "profile": "EN 16931",
+      "title": "Total without VAT is 10.00 too high",
+      "targetRule": "BR-CO-13",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-CO-13",
+            "warning:Arithmetical issue:Payable total in XML is 370.00, but calculated total is 360.00 with tax basis 300.00 and with positions 300.00 = 300.00"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-CO-13"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-CO-13"
+      ]
+    },
+    {
+      "id": "X5",
+      "pdf": "invalid-xml/X5-total-tva.pdf",
+      "xml": "invalid-xml/X5-total-tva.xml",
+      "profile": "EN 16931",
+      "title": "Total VAT differs by 1.00 from the VAT breakdown",
+      "targetRule": "BR-CO-14",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-CO-14",
+            "warning:Arithmetical issue:Payable total in XML is 361.00, but calculated total is 360.00 with tax basis 300.00 and with positions 300.00 = 300.00"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-CO-14"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-CO-14"
+      ]
+    },
+    {
+      "id": "X6",
+      "pdf": "invalid-xml/X6-ttc-un-centime.pdf",
+      "xml": "invalid-xml/X6-ttc-un-centime.xml",
+      "profile": "EN 16931",
+      "title": "Total with VAT is 0.01 too high",
+      "targetRule": "BR-CO-15",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-CO-15",
+            "warning:Arithmetical issue:Payable total in XML is 360.01, but calculated total is 360.00 with tax basis 300.00 and with positions 300.00 = 300.00"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-CO-15"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-CO-15"
+      ]
+    },
+    {
+      "id": "X7",
+      "pdf": "invalid-xml/X7-acompte-non-deduit.pdf",
+      "xml": "invalid-xml/X7-acompte-non-deduit.xml",
+      "profile": "EN 16931",
+      "title": "Prepaid amount not deducted from amount due",
+      "targetRule": "BR-CO-16",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-CO-16",
+            "warning:Arithmetical issue:Payable total in XML is 360.00, but calculated total is 260.00 with tax basis 300.00 and with positions 300.00 = 300.00"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-CO-16"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-CO-16"
+      ]
+    },
+    {
+      "id": "X8",
+      "pdf": "invalid-xml/X8-tva-par-taux.pdf",
+      "xml": "invalid-xml/X8-tva-par-taux.xml",
+      "profile": "EN 16931",
+      "title": "VAT of one rate is 2.00 too high (the rule tolerates up to 1)",
+      "targetRule": "BR-CO-17",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-CO-17",
+            "error:BR-S-09",
+            "warning:Arithmetical issue:Payable total in XML is 362.00, but calculated total is 360.00 with tax basis 300.00 and with positions 300.00 = 300.00"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-CO-17",
+          "fatal:BR-S-09"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-CO-17",
+        "BR-S-09"
+      ]
+    },
+    {
+      "id": "X9",
+      "pdf": "invalid-xml/X9-exoneration-sans-motif.pdf",
+      "xml": "invalid-xml/X9-exoneration-sans-motif.xml",
+      "profile": "EN 16931",
+      "title": "Exemption without a reason",
+      "targetRule": "BR-E-10",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-E-10"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-E-10"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-E-10"
+      ]
+    },
+    {
+      "id": "X10",
+      "pdf": "invalid-xml/X10-vendeur-sans-identifiant.pdf",
+      "xml": "invalid-xml/X10-vendeur-sans-identifiant.xml",
+      "profile": "EN 16931",
+      "title": "Seller has no identifier, legal registration or VAT number",
+      "targetRule": "BR-CO-26",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.10 EN16931 Schematron",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": "invalid",
+          "exitCode": 255,
+          "messages": [
+            "error:BR-CO-26"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [
+          "fatal:BR-CO-26"
+        ],
+        "hybridRules": [],
+        "afRelationship": "Alternative",
+        "brFr": [
+          "fatal:BR-FR-10_BT-30"
+        ]
+      },
+      "triggeredRules": [
+        "BR-CO-26"
+      ]
+    },
+    {
+      "id": "P1",
+      "pdf": "invalid-pdf/P1-pdf-ordinaire.pdf",
+      "xml": "invalid-pdf/P1-pdf-ordinaire.xml",
+      "profile": "EN 16931",
+      "title": "Ordinary PDF instead of PDF/A-3",
+      "targetRule": "BR-HYBRID-02",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.07.2 specification, hybrid document rules (BR-HYBRID), p. 91",
+      "observed": {
+        "verapdf": {
+          "compliant": false,
+          "failed": [
+            "6.2.11.4.1-1",
+            "6.2.4.3-4",
+            "6.6.4-1"
+          ]
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "invalid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": [
+            "error:Not a PDF/A-3"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [
+          "BR-HYBRID-02"
+        ],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-HYBRID-02"
+      ]
+    },
+    {
+      "id": "P2",
+      "pdf": "invalid-pdf/P2-xmp-facturx-absent.pdf",
+      "xml": "invalid-pdf/P2-xmp-facturx-absent.xml",
+      "profile": "EN 16931",
+      "title": "Factur-X XMP metadata and extension schema are missing",
+      "targetRule": "BR-HYBRID-03",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.07.2 specification, hybrid document rules (BR-HYBRID), p. 91",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "invalid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": [
+            "error:XMP Metadata: ConformanceLevel contains invalid value",
+            "error:XMP Metadata: ConformanceLevel not found",
+            "error:XMP Metadata: DocumentFileName contains invalid value",
+            "error:XMP Metadata: DocumentFileName not found",
+            "error:XMP Metadata: DocumentType invalid",
+            "error:XMP Metadata: DocumentType not found",
+            "error:XMP Metadata: Version contains invalid value",
+            "error:XMP Metadata: Version not found"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [
+          "BR-HYBRID-03"
+        ],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-HYBRID-03"
+      ]
+    },
+    {
+      "id": "P3",
+      "pdf": "invalid-pdf/P3-nom-du-xml.pdf",
+      "xml": "invalid-pdf/P3-nom-du-xml.xml",
+      "profile": "EN 16931",
+      "title": "XML attached as facture.xml instead of factur-x.xml",
+      "targetRule": "BR-HYBRID-13",
+      "severity": "Fatal",
+      "expected": {
+        "formatConformant": false
+      },
+      "frenchReform": "no (format error)",
+      "source": "Factur-X 1.07.2 specification, hybrid document rules (BR-HYBRID), p. 91",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "invalid",
+          "pdf": "valid",
+          "xml": null,
+          "exitCode": 255,
+          "messages": [
+            "exception:XML could not be extracted"
+          ]
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [
+          "BR-HYBRID-13",
+          "BR-HYBRID-14"
+        ],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-HYBRID-13",
+        "BR-HYBRID-14"
+      ]
+    },
+    {
+      "id": "P4",
+      "pdf": "invalid-pdf/P4-profil-xmp.pdf",
+      "xml": "invalid-pdf/P4-profil-xmp.xml",
+      "profile": "EN 16931",
+      "title": "XMP says BASIC, XML is EN 16931",
+      "targetRule": "BR-HYBRID-15",
+      "severity": "Warning",
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "not determined by these tools",
+      "source": "Factur-X 1.07.2 specification, hybrid document rules (BR-HYBRID), p. 91",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [
+          "BR-HYBRID-15"
+        ],
+        "afRelationship": "Alternative",
+        "brFr": []
+      },
+      "triggeredRules": [
+        "BR-HYBRID-15"
+      ]
+    },
+    {
+      "id": "P5",
+      "pdf": "invalid-pdf/P5-minimum-alternative.pdf",
+      "xml": "invalid-pdf/P5-minimum-alternative.xml",
+      "profile": "MINIMUM",
+      "title": "MINIMUM attached with AFRelationship Alternative instead of Data",
+      "targetRule": "BR-HYBRID-11",
+      "severity": "Warning",
+      "expected": {
+        "formatConformant": true
+      },
+      "frenchReform": "no (MINIMUM profile)",
+      "source": "Factur-X 1.07.2 specification, hybrid document rules (BR-HYBRID), p. 91",
+      "observed": {
+        "verapdf": {
+          "compliant": true,
+          "failed": []
+        },
+        "mustang": {
+          "overall": "valid",
+          "pdf": "valid",
+          "xml": "valid",
+          "exitCode": 0,
+          "messages": []
+        },
+        "xsd": "valid",
+        "schematron": [],
+        "hybridRules": [
+          "BR-HYBRID-11"
+        ],
+        "afRelationship": "Alternative",
+        "brFr": [
+          "fatal:BR-FR-05_BT-22_AAB",
+          "fatal:BR-FR-05_BT-22_PMD",
+          "fatal:BR-FR-05_BT-22_PMT",
+          "fatal:BR-FR-12_BT-49",
+          "fatal:BR-FR-13_BT-34"
+        ]
+      },
+      "triggeredRules": [
+        "BR-HYBRID-11"
+      ]
+    }
+  ],
+  "validators": {
+    "veraPDF": "1.30.4 (PDF/A-3b)",
+    "Mustang-CLI": "2.27.0",
+    "schematron": "Factur-X 1.10 (ZF_260) XSD and XSLT",
+    "BR-FR": "BR-FR-Flux2-CII.xslt, akretion/factur-x, commit a83409fa"
+  }
+}
